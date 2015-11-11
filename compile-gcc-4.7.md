@@ -29,5 +29,5 @@ index 1c6665d..6d00c0e 100644
  /* maximum key range = 391, duplicates = 0 */
 ```
 
-# install gcc-multilib first  
-../build/configure --prefix=/usr/local/gcc47 --enable-languages=c,c++ --disable-nls
+ # install gcc-multilib first  
+ ../build/configure --prefix=/usr/local/gcc47 --enable-languages=c,c++ --disable-nls
