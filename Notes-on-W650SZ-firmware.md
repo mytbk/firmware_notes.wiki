@@ -1,0 +1,5 @@
+### H2RAMPei
+
+LPC_DEV
+- LGMR = 0xff700001
+- BIOS_DEC_EN1 &= 0xfff7
