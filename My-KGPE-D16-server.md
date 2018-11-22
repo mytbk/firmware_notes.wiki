@@ -10,3 +10,8 @@
 
 delivery fee: 64 CNY
 total: 4679 CNY
+
+performance:
+
+- single thread performance sucks
+- building Linux kernel with defconfig: about 2x speed of my i7-4800MQ notebook
