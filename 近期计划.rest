@@ -1,7 +1,7 @@
 - Haswell
 
   - Crystal Well
-  - Broadwell MRC
+  - Broadwell MRC (why not just use INTEL_SOC_BROADWELL)
   - Haswell MRC reverse engineering
 
 - Skylake
