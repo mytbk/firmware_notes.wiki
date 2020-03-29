@@ -7,6 +7,7 @@
   - with/without webcam
   - is the flash cache the same as M.2 SSD?
   - optional backlight keyboard
+  - keyboard without pointing stick available?
   - 26WHr/46WHr 3-cell battery, 45/65W adapter
   - fingerprint reader
   - smart card reader
