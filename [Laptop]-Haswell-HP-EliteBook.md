@@ -2,8 +2,8 @@
 
 - product spec: https://support.hp.com/us-en/document/c03955656
 - support: https://support.hp.com/us-en/product/hp-elitebook-820-g1-notebook-pc/5405376
-- optional features
-  - touchscreen?
+- features
+  - touch screen?
   - with/without webcam
   - is the flash cache the same as M.2 SSD?
   - optional backlight keyboard
@@ -15,3 +15,11 @@
 ## EliteBook 840 G1
 
 - support: https://support.hp.com/us-en/product/hp-elitebook-840-g1-notebook-pc/5405360/manuals
+- features
+  - QM87 (as said in the manual) or SoC
+  - discrete graphics (switchable?)
+  - 1366x768/1080p
+  - secondary battery: 6-cell 60Wh
+  - fingerprint, smart card, TPM 1.2
+  - keyboard with backlit
+  - touch screen
