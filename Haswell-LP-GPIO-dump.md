@@ -12,3 +12,5 @@
 - (conf0 >> 3) & 1 == 1: LP_GPIO_INPUT_INVERT
 - if (GPIPIRQ2IOXAPIC >> i) & 1 == 1 && lp_gpio_to_pirq(gpio) == i, then gpio is LP_GPIO_PIRQ
 - otherwise gpio is LP_GPIO_INPUT
+
+comments: there's no blink and reset select register support
