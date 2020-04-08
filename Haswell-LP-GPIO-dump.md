@@ -2,7 +2,7 @@
 - (conf0 >> 2) & 1 == 0 (GPIO output)
   - (conf0 >> 30) & 1 == 0: LP_GPIO_OUT_LOW
   - ................. == 1: LP_GPIO_OUT_HIGH
-- (conf1 >> 2) & 1 == 0: LP_GPIO_UNUSED
+- (conf1 >> 2) & 1 == 1: LP_GPIO_UNUSED
 - (GPIO_OWN[set] >> bit) & 1 == 0 (ACPI driver)
   - (GPI_ROUT[set] >> bit) & 1 == 0: LP_GPIO_ACPI_SCI
   - .......................... == 1: LP_GPIO_ACPI_SMI
