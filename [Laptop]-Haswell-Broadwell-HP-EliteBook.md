@@ -24,3 +24,8 @@
   - fingerprint, smart card, TPM 1.2
   - keyboard with backlit
   - touch screen
+
+## EliteBook 840 G2
+
+- dmesg: https://gist.github.com/JuHwon/a076b7e7d16778f13879bdc4abbd63ed
+  - it shows dGPU is at PCIe root port #4 (The id of 00:1c.3 is 8086:9c96)
